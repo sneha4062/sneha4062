@@ -1,18 +1,17 @@
+```md
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=SNEHA%20KUMARI&fontSize=48&fontColor=00D9FF&fontAlignY=45&desc=Computer%20Science%20Student%20%7C%20Building%20Real-World%20Projects&descSize=15&descColor=F0F6FC&descAlignY=70" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=Hi,%20I'm%20Sneha&fontSize=48&fontColor=FF9F43&fontAlignY=45&desc=Computer%20Science%20Student%20%7C%20Building%20Real-World%20Projects&descSize=15&descColor=F0F6FC&descAlignY=70" width="100%" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Real-World+Projects;Exploring+Artificial+Intelligence;Learning+Java%2C+DSA%2C+Python+%26+C;Google+Gemini+Student+Ambassador" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=FF9F43&center=true&vCenter=true&width=650&lines=Building+Real-World+Projects;Exploring+Artificial+Intelligence;Learning+Java%2C+DSA%2C+Python+%26+C;Google+Gemini+Student+Ambassador" />
 
 </div>
 
 ---
-
-<!-- ==================== ABOUT ME ==================== -->
 
 ## About Me
 
@@ -28,40 +27,33 @@ I believe in learning by building, experimenting with ideas, and turning concept
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
-
 ## Technical Toolkit
 
-### Languages
+### Programming Languages
 
 <p>
-<img src="https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/Dart-0D1117?style=for-the-badge&logo=dart&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 </p>
 
 ### Web Technologies
 
 <p>
-<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=B6FF00" />
-<img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=F0F6FC" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/Flask-333333?style=for-the-badge&logo=flask&logoColor=white" />
 </p>
 
 ### Tools & Platforms
 
 <p>
-<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC" />
-<img src="https://img.shields.io/badge/Google_Gemini-0D1117?style=for-the-badge&logo=googlegemini&logoColor=00D9FF" />
-<img src="https://img.shields.io/badge/JSON-0D1117?style=for-the-badge&logo=json&logoColor=B6FF00" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
-
-<!-- ==================== PROJECTS ==================== -->
 
 ## Featured Projects
 
@@ -103,7 +95,7 @@ A cross-platform project focused on measuring digital consumption and screen act
 
 ### 4. Employee Management System
 
-**Python | Flask | HTML | CSS | JavaScript | JSON**
+**Python | Flask | HTML | CSS | JavaScript**
 
 A web-based system for managing employee records and related information.
 
@@ -125,8 +117,6 @@ An AI-powered PCOD support application concept focused on helping users track li
 
 ---
 
-<!-- ==================== CURRENT FOCUS ==================== -->
-
 ## Currently Learning & Exploring
 
 - Data Structures and Algorithms
@@ -137,69 +127,51 @@ An AI-powered PCOD support application concept focused on helping users track li
 
 ---
 
-<!-- ==================== ACHIEVEMENTS ==================== -->
-
 ## Achievements
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Google-Gemini%20Student%20Ambassador-0D1117?style=for-the-badge&logo=google&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/Google-Gemini%20Student%20Ambassador-4285F4?style=for-the-badge&logo=google&logoColor=white" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Recognition-Top%2010-B6FF00?style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/Recognition-Top%2010-FF9F43?style=for-the-badge&labelColor=0D1117" />
 
 </div>
 
 ---
-
-<!-- ==================== GITHUB STATISTICS ==================== -->
 
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sneha4062&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=B6FF00&text_color=F0F6FC&ring_color=00D9FF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sneha4062&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF9F43&icon_color=98D8AA&text_color=F0F6FC" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneha4062&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=F0F6FC" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sneha4062&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF9F43&text_color=F0F6FC" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=sneha4062&hide_border=true&background=0D1117&ring=00D9FF&fire=B6FF00&currStreakLabel=00D9FF&sideLabels=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" width="70%" />
+<img src="https://streak-stats.demolab.com?user=sneha4062&hide_border=true&background=0D1117&ring=FF9F43&fire=FF6B6B&currStreakLabel=FF9F43&sideLabels=F0F6FC&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E" width="70%" />
 
 </div>
 
 ---
-
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sneha4062&bg_color=0D1117&color=F0F6FC&line=00D9FF&point=B6FF00&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-<!-- ==================== CONNECT ==================== -->
 
 ## Let's Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/sneha4062">
-<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D9FF" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
 <a href="https://github.com/sneha4062">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sneha4062&style=flat-square&color=00D9FF&label=PROFILE+VIEWS" />
+<a href="mailto:snehakmrsn@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -209,6 +181,5 @@ An AI-powered PCOD support application concept focused on helping users track li
 
 ### BUILD. LEARN. IMPROVE.
 
-<sub>Building Real-World Projects, one step at a time.</sub>
-
 </div>
+```
